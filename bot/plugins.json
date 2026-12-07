@@ -2,14 +2,18 @@
  "enabled": [
   "aitherium-agents",
   "aitherium_feedback",
-  "arena",
+  "bounties",
+  "channel-watch",
   "collab",
   "collective",
   "collective-profile",
   "collective-work",
+  "gather",
   "join",
   "onboard",
   "orchestrator",
+  "orientation",
+  "server-gitops",
   "spaces"
  ],
  "disabled": []
