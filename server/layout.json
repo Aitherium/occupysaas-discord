@@ -1039,6 +1039,22 @@
    "topic": "Open discussion for Work and Knowledge products.",
    "position": 45,
    "overwrites": []
+  },
+  {
+   "name": "music",
+   "type": "text",
+   "category": "Off Topic",
+   "topic": "",
+   "position": 46,
+   "overwrites": []
+  },
+  {
+   "name": "game-dev",
+   "type": "text",
+   "category": "Off Topic",
+   "topic": "",
+   "position": 47,
+   "overwrites": []
   }
  ],
  "everyone_permissions": "2222085186637377"
