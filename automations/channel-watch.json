@@ -1,0 +1,54 @@
+{
+ "enabled": true,
+ "categories": [
+  "Comms and Social",
+  "Creative and Engineering",
+  "Data and AI",
+  "Home and Health",
+  "Infra and Sovereign Cloud",
+  "Mobility and Commerce",
+  "Money and Legal",
+  "Office and Docs",
+  "Work and Knowledge"
+ ],
+ "channels": [
+  "contributing-coordination",
+  "developers",
+  "how-to-help-contribute",
+  "zero-authy",
+  "sales-compel"
+ ],
+ "exclude_channels": [
+  "general",
+  "introductions",
+  "mods",
+  "aither-log",
+  "business-suits-🕴️"
+ ],
+ "suffixes": [
+  "-discuss",
+  "-support",
+  "-plan"
+ ],
+ "auto_reply": false,
+ "reply_after_hours": 3,
+ "digest_channel": "daily-digest",
+ "feed_channel": "aither-log",
+ "channel_names": [
+  "contributing-coordination",
+  "developers",
+  "how-to-help-contribute",
+  "zero-authy",
+  "sales-compel"
+ ],
+ "fast_path": false,
+ "fast_after_minutes": 3,
+ "fast_per_hour": 4,
+ "research": true,
+ "track_board": true,
+ "summary_every": 40,
+ "cards": true,
+ "pulse": true,
+ "pulse_hour": 15,
+ "timezone": "America/Los_Angeles"
+}

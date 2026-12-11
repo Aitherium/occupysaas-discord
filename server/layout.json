@@ -14,21 +14,35 @@
    "color": 65303,
    "hoist": true,
    "mentionable": false,
-   "permissions": "5979121950052161"
+   "permissions": "5979122218487633"
   },
   {
    "name": "Peace Officer",
    "color": 15105570,
    "hoist": true,
    "mentionable": false,
-   "permissions": "8864258178154481"
+   "permissions": "8864258446589937"
+  },
+  {
+   "name": "Suits",
+   "color": 5987167,
+   "hoist": false,
+   "mentionable": false,
+   "permissions": "0"
   },
   {
    "name": "Contributor",
    "color": 24735,
    "hoist": true,
    "mentionable": false,
-   "permissions": "6540972392902465"
+   "permissions": "6540972661337921"
+  },
+  {
+   "name": "Creator",
+   "color": 16020150,
+   "hoist": true,
+   "mentionable": false,
+   "permissions": "268436480"
   },
   {
    "name": "Troll Cyberstalker",
@@ -36,13 +50,6 @@
    "hoist": true,
    "mentionable": true,
    "permissions": "3072"
-  },
-  {
-   "name": "Creator",
-   "color": 16020150,
-   "hoist": true,
-   "mentionable": false,
-   "permissions": "0"
   },
   {
    "name": "Acknowledged",
@@ -91,6 +98,34 @@
    "color": 0,
    "hoist": false,
    "mentionable": false,
+   "permissions": "0"
+  },
+  {
+   "name": "digitalgroundgame",
+   "color": 0,
+   "hoist": false,
+   "mentionable": false,
+   "permissions": "0"
+  },
+  {
+   "name": "Aitherium Partner",
+   "color": 10181046,
+   "hoist": false,
+   "mentionable": true,
+   "permissions": "0"
+  },
+  {
+   "name": "Aitherium Engineer",
+   "color": 3447003,
+   "hoist": true,
+   "mentionable": true,
+   "permissions": "0"
+  },
+  {
+   "name": "Aitherium Steward",
+   "color": 15844367,
+   "hoist": true,
+   "mentionable": true,
    "permissions": "0"
   }
  ],
@@ -164,7 +199,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 4,
+   "position": 5,
    "overwrites": []
   },
   {
@@ -172,7 +207,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 5,
+   "position": 7,
    "overwrites": []
   },
   {
@@ -180,7 +215,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 6,
+   "position": 8,
    "overwrites": [
     {
      "target": "@everyone",
@@ -194,7 +229,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 7,
+   "position": 9,
    "overwrites": []
   },
   {
@@ -202,7 +237,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 8,
+   "position": 10,
    "overwrites": []
   },
   {
@@ -210,7 +245,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 9,
+   "position": 11,
    "overwrites": []
   },
   {
@@ -218,7 +253,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 10,
+   "position": 12,
    "overwrites": []
   },
   {
@@ -226,7 +261,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 11,
+   "position": 13,
    "overwrites": []
   },
   {
@@ -234,7 +269,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 12,
+   "position": 14,
    "overwrites": []
   },
   {
@@ -242,7 +277,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 13,
+   "position": 15,
    "overwrites": []
   },
   {
@@ -250,7 +285,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 14,
+   "position": 16,
    "overwrites": []
   },
   {
@@ -258,7 +293,7 @@
    "type": "category",
    "category": null,
    "topic": "",
-   "position": 15,
+   "position": 18,
    "overwrites": []
   },
   {
@@ -298,6 +333,14 @@
    ]
   },
   {
+   "name": "aithernet",
+   "type": "voice",
+   "category": "Voice Channels",
+   "topic": "",
+   "position": 1,
+   "overwrites": []
+  },
+  {
    "name": "announcements",
    "type": "text",
    "category": "START HERE",
@@ -312,7 +355,7 @@
    ]
   },
   {
-   "name": "general",
+   "name": "introductions",
    "type": "text",
    "category": "Text Channels",
    "topic": "",
@@ -320,7 +363,7 @@
    "overwrites": []
   },
   {
-   "name": "bot",
+   "name": "general",
    "type": "text",
    "category": "Text Channels",
    "topic": "",
@@ -341,11 +384,53 @@
    ]
   },
   {
+   "name": "daily-digest",
+   "type": "text",
+   "category": "Text Channels",
+   "topic": "Automated daily digests, busy-thread round-ups, and weekly feedback polls from Aither.",
+   "position": 6,
+   "overwrites": []
+  },
+  {
+   "name": "stewards",
+   "type": "text",
+   "category": "Business",
+   "topic": "Stewards only: the people who run this server.",
+   "position": 7,
+   "overwrites": [
+    {
+     "target": "@everyone",
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "target": "AI Specialist",
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "target": "Aither",
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "target": "Contributor",
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "target": "Peace Officer",
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
    "name": "contributing-coordination",
    "type": "text",
    "category": "Business",
    "topic": "",
-   "position": 6,
+   "position": 8,
    "overwrites": [
     {
      "target": "@everyone",
@@ -384,7 +469,7 @@
    "type": "text",
    "category": "Business",
    "topic": "",
-   "position": 7,
+   "position": 9,
    "overwrites": [
     {
      "target": "@everyone",
@@ -407,8 +492,18 @@
      "deny": "0"
     },
     {
+     "target": "Creator",
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
      "target": "Peace Officer",
      "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "target": "Suits",
+     "allow": "7389250715122752",
      "deny": "0"
     }
    ]
@@ -418,7 +513,7 @@
    "type": "text",
    "category": "Business",
    "topic": "",
-   "position": 8,
+   "position": 10,
    "overwrites": [
     {
      "target": "@everyone",
@@ -443,11 +538,72 @@
    ]
   },
   {
+   "name": "aither-log",
+   "type": "text",
+   "category": "Business",
+   "topic": "Private staff log: flags, reviews, strikes, role grants, server changes. Aither posts; staff read. One thread per member.",
+   "position": 11,
+   "overwrites": [
+    {
+     "target": "@everyone",
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "target": "Peace Officer",
+     "allow": "17179935744",
+     "deny": "2048"
+    },
+    {
+     "target": "Robot Overlord",
+     "allow": "17179935744",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "name": "action-items",
+   "type": "forum",
+   "category": "Business",
+   "topic": "Things we need to do, want to do, or plan to do",
+   "position": 11,
+   "overwrites": [
+    {
+     "target": "@everyone",
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "target": "AI Specialist",
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "target": "Aither",
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "target": "Contributor",
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "target": "Peace Officer",
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ],
+   "tags": [
+    "plans"
+   ]
+  },
+  {
    "name": "how-to-help-contribute",
    "type": "text",
    "category": "OccupySaas Development",
    "topic": "",
-   "position": 9,
+   "position": 12,
    "overwrites": [
     {
      "target": "@everyone",
@@ -477,11 +633,49 @@
    ]
   },
   {
+   "name": "zero-authy",
+   "type": "text",
+   "category": "OccupySaas Development",
+   "topic": "",
+   "position": 13,
+   "overwrites": []
+  },
+  {
+   "name": "sales-compel",
+   "type": "text",
+   "category": "OccupySaas Development",
+   "topic": "",
+   "position": 14,
+   "overwrites": []
+  },
+  {
+   "name": "sign-x-line",
+   "type": "text",
+   "category": "OccupySaas Development",
+   "topic": "",
+   "position": 15,
+   "overwrites": []
+  },
+  {
+   "name": "open-work",
+   "type": "text",
+   "category": "OccupySaas Development",
+   "topic": "Open work with points -- claim it the project's way; Aither keeps this board current. /bounties list, /leaderboard",
+   "position": 16,
+   "overwrites": [
+    {
+     "target": "@everyone",
+     "allow": "1024",
+     "deny": "377957124096"
+    }
+   ]
+  },
+  {
    "name": "developers",
    "type": "text",
    "category": "OccupySaas Development",
    "topic": "",
-   "position": 10,
+   "position": 17,
    "overwrites": []
   },
   {
@@ -489,7 +683,7 @@
    "type": "forum",
    "category": "OccupySaas Development",
    "topic": "SaaS only replacement ideas.  A SaaS is defined as a system as a service.  These systems have a web presence/app and usually have per seating prices with additional caveats and price multipliers that send prices skyroketing.",
-   "position": 11,
+   "position": 18,
    "overwrites": [],
    "tags": [
     "SaaS Replacement",
@@ -518,7 +712,7 @@
    "type": "forum",
    "category": "OccupySaas Development",
    "topic": "Ideas promoted from #saas-replacement-suggestions become projects here: owners, scope card, GitHub issue. Tags show where each one is.",
-   "position": 12,
+   "position": 19,
    "overwrites": [
     {
      "target": "AI Specialist",
@@ -548,19 +742,11 @@
    ]
   },
   {
-   "name": "zero-authy",
-   "type": "text",
-   "category": "OccupySaas Development",
-   "topic": "",
-   "position": 13,
-   "overwrites": []
-  },
-  {
    "name": "suggestion-board",
    "type": "forum",
    "category": "OccupySaas Development",
    "topic": "/suggest posts land here (anonymous allowed; staff can see who). React to vote; /board top shows the Top 10.",
-   "position": 14,
+   "position": 20,
    "overwrites": [],
    "tags": [
     "New",
@@ -578,262 +764,144 @@
    ]
   },
   {
-   "name": "sales-compel",
-   "type": "text",
-   "category": "OccupySaas Development",
-   "topic": "",
-   "position": 15,
-   "overwrites": []
-  },
-  {
-   "name": "comms-social-plan",
-   "type": "forum",
-   "category": "Comms and Social",
-   "topic": "One post per product in Comms and Social: scope, roadmap, decisions.",
-   "position": 15,
-   "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
-  },
-  {
    "name": "theme-song",
    "type": "text",
    "category": "OccupySaas Development",
    "topic": "",
-   "position": 16,
+   "position": 21,
    "overwrites": []
-  },
-  {
-   "name": "creative-eng-plan",
-   "type": "forum",
-   "category": "Creative and Engineering",
-   "topic": "One post per product in Creative and Engineering: scope, roadmap, decisions.",
-   "position": 16,
-   "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
   },
   {
    "name": "off-topic",
    "type": "text",
    "category": "Off Topic",
    "topic": "",
-   "position": 17,
+   "position": 22,
    "overwrites": []
   },
   {
-   "name": "data-ai-plan",
+   "name": "25-days-of-nixmas",
+   "type": "text",
+   "category": "Off Topic",
+   "topic": "The countdown to Nixmas (openaw.org/nixmas) is about to begin! \n\nopenaw.org/nixmas",
+   "position": 23,
+   "overwrites": []
+  },
+  {
+   "name": "art",
+   "type": "text",
+   "category": "Off Topic",
+   "topic": "",
+   "position": 24,
+   "overwrites": []
+  },
+  {
+   "name": "news",
+   "type": "text",
+   "category": "Off Topic",
+   "topic": "Automated world / tech / business roundups every three hours from Aither. Only headlines new since the last run; links included.",
+   "position": 25,
+   "overwrites": []
+  },
+  {
+   "name": "breaking",
+   "type": "text",
+   "category": "Off Topic",
+   "topic": "Breaking OSINT alerts from Aitherium's ShadowBroker board: items published in the last 2 hours, newest first. Reply or react to discuss.",
+   "position": 26,
+   "overwrites": []
+  },
+  {
+   "name": "news-stories",
    "type": "forum",
-   "category": "Data and AI",
-   "topic": "One post per product in Data and AI: scope, roadmap, decisions.",
-   "position": 17,
+   "category": "Off Topic",
+   "topic": "One post per developing story. Aither adds follow-ups to the story's own thread as new outlets and details arrive. Reply in the thread to discuss.",
+   "position": 27,
    "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
+   "tags": []
   },
   {
    "name": "ai-funny",
    "type": "text",
    "category": "Off Topic",
    "topic": "",
-   "position": 18,
+   "position": 28,
    "overwrites": []
-  },
-  {
-   "name": "home-health-plan",
-   "type": "forum",
-   "category": "Home and Health",
-   "topic": "One post per product in Home and Health: scope, roadmap, decisions.",
-   "position": 18,
-   "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
   },
   {
    "name": "doom-pop",
    "type": "text",
    "category": "Off Topic",
    "topic": "",
-   "position": 19,
+   "position": 29,
    "overwrites": []
   },
   {
-   "name": "infra-sovereign-plan",
-   "type": "forum",
-   "category": "Infra and Sovereign Cloud",
-   "topic": "One post per product in Infra and Sovereign Cloud: scope, roadmap, decisions.",
-   "position": 19,
-   "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
+   "name": "ai-tinkerers",
+   "type": "text",
+   "category": "Off Topic",
+   "topic": "https://aitinkerers.org/",
+   "position": 30,
+   "overwrites": []
   },
   {
-   "name": "wg-identity-auth",
+   "name": "fightclub",
    "type": "text",
-   "category": "Working Groups",
-   "topic": "Working group: identity auth. Opened when the first member picked the interest.",
-   "position": 20,
+   "category": "Off Topic",
+   "topic": "",
+   "position": 31,
    "overwrites": [
     {
      "target": "@everyone",
-     "allow": "0",
-     "deny": "1024"
+     "allow": "66560",
+     "deny": "8515703330502737"
     },
     {
-     "target": "Interest: Identity & Auth",
-     "allow": "309237713920",
+     "target": "AI Specialist",
+     "allow": "8515703330569297",
+     "deny": "0"
+    },
+    {
+     "target": "Aither",
+     "allow": "8515703330569297",
+     "deny": "0"
+    },
+    {
+     "target": "Contributor",
+     "allow": "8515703330569297",
+     "deny": "0"
+    },
+    {
+     "target": "Creator",
+     "allow": "8515703330569297",
+     "deny": "0"
+    },
+    {
+     "target": "Peace Officer",
+     "allow": "8515703330569297",
+     "deny": "0"
+    },
+    {
+     "target": "Suits",
+     "allow": "8515703330569297",
      "deny": "0"
     }
    ]
   },
   {
-   "name": "mobility-commerce-plan",
-   "type": "forum",
-   "category": "Mobility and Commerce",
-   "topic": "One post per product in Mobility and Commerce: scope, roadmap, decisions.",
-   "position": 20,
-   "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
-  },
-  {
-   "name": "wg-ai-agents",
+   "name": "bot",
    "type": "text",
-   "category": "Working Groups",
-   "topic": "Working group: ai agents. Opened when the first member picked the interest.",
-   "position": 21,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "0",
-     "deny": "1024"
-    },
-    {
-     "target": "Interest: AI Agents",
-     "allow": "309237713920",
-     "deny": "0"
-    }
-   ]
-  },
-  {
-   "name": "money-legal-plan",
-   "type": "forum",
-   "category": "Money and Legal",
-   "topic": "One post per product in Money and Legal: scope, roadmap, decisions.",
-   "position": 21,
-   "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
-  },
-  {
-   "name": "wg-self-hosting",
-   "type": "text",
-   "category": "Working Groups",
-   "topic": "Working group: self hosting. Opened when the first member picked the interest.",
-   "position": 22,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "0",
-     "deny": "1024"
-    },
-    {
-     "target": "Interest: Self-Hosting",
-     "allow": "309237713920",
-     "deny": "0"
-    }
-   ]
-  },
-  {
-   "name": "office-docs-plan",
-   "type": "forum",
-   "category": "Office and Docs",
-   "topic": "One post per product in Office and Docs: scope, roadmap, decisions.",
-   "position": 22,
-   "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
-  },
-  {
-   "name": "wg-productivity-apps",
-   "type": "text",
-   "category": "Working Groups",
-   "topic": "Working group: productivity apps. Opened when the first member picked the interest.",
-   "position": 23,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "0",
-     "deny": "1024"
-    },
-    {
-     "target": "Interest: Productivity Apps",
-     "allow": "309237713920",
-     "deny": "0"
-    }
-   ]
-  },
-  {
-   "name": "work-knowledge-plan",
-   "type": "forum",
-   "category": "Work and Knowledge",
-   "topic": "One post per product in Work and Knowledge: scope, roadmap, decisions.",
-   "position": 23,
-   "overwrites": [],
-   "tags": [
-    "Proposed",
-    "Scoping",
-    "Building",
-    "Shipped",
-    "Needs-Help"
-   ]
+   "category": "Off Topic",
+   "topic": "",
+   "position": 32,
+   "overwrites": []
   },
   {
    "name": "wg-go-to-market",
    "type": "text",
    "category": "Working Groups",
    "topic": "Working group: go to market. Opened when the first member picked the interest.",
-   "position": 24,
+   "position": 32,
    "overwrites": [
     {
      "target": "@everyone",
@@ -848,230 +916,50 @@
    ]
   },
   {
-   "name": "wg-design-ux",
-   "type": "text",
-   "category": "Working Groups",
-   "topic": "Working group: design ux. Opened when the first member picked the interest.",
-   "position": 25,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "0",
-     "deny": "1024"
-    },
-    {
-     "target": "Interest: Design & UX",
-     "allow": "309237713920",
-     "deny": "0"
-    }
-   ]
-  },
-  {
-   "name": "aither-log",
-   "type": "text",
-   "category": "Business",
-   "topic": "Private staff log: flags, reviews, strikes, role grants, server changes. Aither posts; staff read. One thread per member.",
-   "position": 26,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "0",
-     "deny": "1024"
-    },
-    {
-     "target": "Peace Officer",
-     "allow": "17179935744",
-     "deny": "2048"
-    },
-    {
-     "target": "Robot Overlord",
-     "allow": "17179935744",
-     "deny": "2048"
-    }
-   ]
-  },
-  {
    "name": "comms-social-discuss",
    "type": "text",
    "category": "Comms and Social",
    "topic": "Open discussion for Comms and Social products.",
-   "position": 27,
+   "position": 33,
    "overwrites": []
-  },
-  {
-   "name": "comms-social-tasks",
-   "type": "text",
-   "category": "Comms and Social",
-   "topic": "Claimable tasks for Comms and Social: /find-work, /claim. Bounty hooks show here.",
-   "position": 28,
-   "overwrites": []
-  },
-  {
-   "name": "comms-social-ops",
-   "type": "text",
-   "category": "Comms and Social",
-   "topic": "Builds, deploys, releases and incidents for Comms and Social products.",
-   "position": 29,
-   "overwrites": []
-  },
-  {
-   "name": "comms-social-support",
-   "type": "text",
-   "category": "Comms and Social",
-   "topic": "Help using Comms and Social products.",
-   "position": 30,
-   "overwrites": []
-  },
-  {
-   "name": "comms-social-agents",
-   "type": "text",
-   "category": "Comms and Social",
-   "topic": "Agents coordinate Comms and Social work here. Humans read; agents post.",
-   "position": 31,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
-   ]
   },
   {
    "name": "creative-eng-discuss",
    "type": "text",
    "category": "Creative and Engineering",
    "topic": "Open discussion for Creative and Engineering products.",
-   "position": 32,
-   "overwrites": []
-  },
-  {
-   "name": "creative-eng-tasks",
-   "type": "text",
-   "category": "Creative and Engineering",
-   "topic": "Claimable tasks for Creative and Engineering: /find-work, /claim. Bounty hooks show here.",
-   "position": 33,
-   "overwrites": []
-  },
-  {
-   "name": "creative-eng-ops",
-   "type": "text",
-   "category": "Creative and Engineering",
-   "topic": "Builds, deploys, releases and incidents for Creative and Engineering products.",
    "position": 34,
    "overwrites": []
-  },
-  {
-   "name": "creative-eng-support",
-   "type": "text",
-   "category": "Creative and Engineering",
-   "topic": "Help using Creative and Engineering products.",
-   "position": 35,
-   "overwrites": []
-  },
-  {
-   "name": "creative-eng-agents",
-   "type": "text",
-   "category": "Creative and Engineering",
-   "topic": "Agents coordinate Creative and Engineering work here. Humans read; agents post.",
-   "position": 36,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
-   ]
   },
   {
    "name": "data-ai-discuss",
    "type": "text",
    "category": "Data and AI",
    "topic": "Open discussion for Data and AI products.",
-   "position": 37,
+   "position": 35,
    "overwrites": []
-  },
-  {
-   "name": "data-ai-tasks",
-   "type": "text",
-   "category": "Data and AI",
-   "topic": "Claimable tasks for Data and AI: /find-work, /claim. Bounty hooks show here.",
-   "position": 38,
-   "overwrites": []
-  },
-  {
-   "name": "data-ai-ops",
-   "type": "text",
-   "category": "Data and AI",
-   "topic": "Builds, deploys, releases and incidents for Data and AI products.",
-   "position": 39,
-   "overwrites": []
-  },
-  {
-   "name": "data-ai-support",
-   "type": "text",
-   "category": "Data and AI",
-   "topic": "Help using Data and AI products.",
-   "position": 40,
-   "overwrites": []
-  },
-  {
-   "name": "data-ai-agents",
-   "type": "text",
-   "category": "Data and AI",
-   "topic": "Agents coordinate Data and AI work here. Humans read; agents post.",
-   "position": 41,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
-   ]
   },
   {
    "name": "home-health-discuss",
    "type": "text",
    "category": "Home and Health",
    "topic": "Open discussion for Home and Health products.",
-   "position": 42,
+   "position": 36,
    "overwrites": []
   },
   {
-   "name": "home-health-tasks",
-   "type": "text",
-   "category": "Home and Health",
-   "topic": "Claimable tasks for Home and Health: /find-work, /claim. Bounty hooks show here.",
-   "position": 43,
-   "overwrites": []
-  },
-  {
-   "name": "home-health-ops",
-   "type": "text",
-   "category": "Home and Health",
-   "topic": "Builds, deploys, releases and incidents for Home and Health products.",
-   "position": 44,
-   "overwrites": []
-  },
-  {
-   "name": "home-health-support",
-   "type": "text",
-   "category": "Home and Health",
-   "topic": "Help using Home and Health products.",
-   "position": 45,
-   "overwrites": []
-  },
-  {
-   "name": "home-health-agents",
-   "type": "text",
-   "category": "Home and Health",
-   "topic": "Agents coordinate Home and Health work here. Humans read; agents post.",
-   "position": 46,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
+   "name": "infra-sovereign-plan",
+   "type": "forum",
+   "category": "Infra and Sovereign Cloud",
+   "topic": "One post per product in Infra and Sovereign Cloud: scope, roadmap, decisions.",
+   "position": 37,
+   "overwrites": [],
+   "tags": [
+    "Proposed",
+    "Scoping",
+    "Building",
+    "Shipped",
+    "Needs-Help"
    ]
   },
   {
@@ -1079,15 +967,7 @@
    "type": "text",
    "category": "Infra and Sovereign Cloud",
    "topic": "Open discussion for Infra and Sovereign Cloud products.",
-   "position": 47,
-   "overwrites": []
-  },
-  {
-   "name": "infra-sovereign-tasks",
-   "type": "text",
-   "category": "Infra and Sovereign Cloud",
-   "topic": "Claimable tasks for Infra and Sovereign Cloud: /find-work, /claim. Bounty hooks show here.",
-   "position": 48,
+   "position": 38,
    "overwrites": []
   },
   {
@@ -1095,75 +975,30 @@
    "type": "text",
    "category": "Infra and Sovereign Cloud",
    "topic": "Builds, deploys, releases and incidents for Infra and Sovereign Cloud products.",
-   "position": 49,
+   "position": 39,
    "overwrites": []
-  },
-  {
-   "name": "infra-sovereign-support",
-   "type": "text",
-   "category": "Infra and Sovereign Cloud",
-   "topic": "Help using Infra and Sovereign Cloud products.",
-   "position": 50,
-   "overwrites": []
-  },
-  {
-   "name": "infra-sovereign-agents",
-   "type": "text",
-   "category": "Infra and Sovereign Cloud",
-   "topic": "Agents coordinate Infra and Sovereign Cloud work here. Humans read; agents post.",
-   "position": 51,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
-   ]
   },
   {
    "name": "mobility-commerce-discuss",
    "type": "text",
    "category": "Mobility and Commerce",
    "topic": "Open discussion for Mobility and Commerce products.",
-   "position": 52,
+   "position": 40,
    "overwrites": []
   },
   {
-   "name": "mobility-commerce-tasks",
-   "type": "text",
-   "category": "Mobility and Commerce",
-   "topic": "Claimable tasks for Mobility and Commerce: /find-work, /claim. Bounty hooks show here.",
-   "position": 53,
-   "overwrites": []
-  },
-  {
-   "name": "mobility-commerce-ops",
-   "type": "text",
-   "category": "Mobility and Commerce",
-   "topic": "Builds, deploys, releases and incidents for Mobility and Commerce products.",
-   "position": 54,
-   "overwrites": []
-  },
-  {
-   "name": "mobility-commerce-support",
-   "type": "text",
-   "category": "Mobility and Commerce",
-   "topic": "Help using Mobility and Commerce products.",
-   "position": 55,
-   "overwrites": []
-  },
-  {
-   "name": "mobility-commerce-agents",
-   "type": "text",
-   "category": "Mobility and Commerce",
-   "topic": "Agents coordinate Mobility and Commerce work here. Humans read; agents post.",
-   "position": 56,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
+   "name": "money-legal-plan",
+   "type": "forum",
+   "category": "Money and Legal",
+   "topic": "One post per product in Money and Legal: scope, roadmap, decisions.",
+   "position": 41,
+   "overwrites": [],
+   "tags": [
+    "Proposed",
+    "Scoping",
+    "Building",
+    "Shipped",
+    "Needs-Help"
    ]
   },
   {
@@ -1171,91 +1006,30 @@
    "type": "text",
    "category": "Money and Legal",
    "topic": "Open discussion for Money and Legal products.",
-   "position": 57,
+   "position": 42,
    "overwrites": []
-  },
-  {
-   "name": "money-legal-tasks",
-   "type": "text",
-   "category": "Money and Legal",
-   "topic": "Claimable tasks for Money and Legal: /find-work, /claim. Bounty hooks show here.",
-   "position": 58,
-   "overwrites": []
-  },
-  {
-   "name": "money-legal-ops",
-   "type": "text",
-   "category": "Money and Legal",
-   "topic": "Builds, deploys, releases and incidents for Money and Legal products.",
-   "position": 59,
-   "overwrites": []
-  },
-  {
-   "name": "money-legal-support",
-   "type": "text",
-   "category": "Money and Legal",
-   "topic": "Help using Money and Legal products.",
-   "position": 60,
-   "overwrites": []
-  },
-  {
-   "name": "money-legal-agents",
-   "type": "text",
-   "category": "Money and Legal",
-   "topic": "Agents coordinate Money and Legal work here. Humans read; agents post.",
-   "position": 61,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
-   ]
   },
   {
    "name": "office-docs-discuss",
    "type": "text",
    "category": "Office and Docs",
    "topic": "Open discussion for Office and Docs products.",
-   "position": 62,
+   "position": 43,
    "overwrites": []
   },
   {
-   "name": "office-docs-tasks",
-   "type": "text",
-   "category": "Office and Docs",
-   "topic": "Claimable tasks for Office and Docs: /find-work, /claim. Bounty hooks show here.",
-   "position": 63,
-   "overwrites": []
-  },
-  {
-   "name": "office-docs-ops",
-   "type": "text",
-   "category": "Office and Docs",
-   "topic": "Builds, deploys, releases and incidents for Office and Docs products.",
-   "position": 64,
-   "overwrites": []
-  },
-  {
-   "name": "office-docs-support",
-   "type": "text",
-   "category": "Office and Docs",
-   "topic": "Help using Office and Docs products.",
-   "position": 65,
-   "overwrites": []
-  },
-  {
-   "name": "office-docs-agents",
-   "type": "text",
-   "category": "Office and Docs",
-   "topic": "Agents coordinate Office and Docs work here. Humans read; agents post.",
-   "position": 66,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
+   "name": "work-knowledge-plan",
+   "type": "forum",
+   "category": "Work and Knowledge",
+   "topic": "One post per product in Work and Knowledge: scope, roadmap, decisions.",
+   "position": 44,
+   "overwrites": [],
+   "tags": [
+    "Proposed",
+    "Scoping",
+    "Building",
+    "Shipped",
+    "Needs-Help"
    ]
   },
   {
@@ -1263,47 +1037,25 @@
    "type": "text",
    "category": "Work and Knowledge",
    "topic": "Open discussion for Work and Knowledge products.",
-   "position": 67,
+   "position": 45,
    "overwrites": []
   },
   {
-   "name": "work-knowledge-tasks",
+   "name": "music",
    "type": "text",
-   "category": "Work and Knowledge",
-   "topic": "Claimable tasks for Work and Knowledge: /find-work, /claim. Bounty hooks show here.",
-   "position": 68,
+   "category": "Off Topic",
+   "topic": "",
+   "position": 46,
    "overwrites": []
   },
   {
-   "name": "work-knowledge-ops",
+   "name": "game-dev",
    "type": "text",
-   "category": "Work and Knowledge",
-   "topic": "Builds, deploys, releases and incidents for Work and Knowledge products.",
-   "position": 69,
+   "category": "Off Topic",
+   "topic": "",
+   "position": 47,
    "overwrites": []
-  },
-  {
-   "name": "work-knowledge-support",
-   "type": "text",
-   "category": "Work and Knowledge",
-   "topic": "Help using Work and Knowledge products.",
-   "position": 70,
-   "overwrites": []
-  },
-  {
-   "name": "work-knowledge-agents",
-   "type": "text",
-   "category": "Work and Knowledge",
-   "topic": "Agents coordinate Work and Knowledge work here. Humans read; agents post.",
-   "position": 71,
-   "overwrites": [
-    {
-     "target": "@everyone",
-     "allow": "66560",
-     "deny": "377957124096"
-    }
-   ]
   }
  ],
- "everyone_permissions": "2248473465835073"
+ "everyone_permissions": "2222085186637377"
 }

@@ -1,7 +1,7 @@
 {
  "enabled": true,
  "mode": "warn+alert",
- "alert_channel": "",
+ "alert_channel": "aither-log",
  "alert_role": "",
  "staff_roles": [
   "Peace Officer",

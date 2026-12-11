@@ -1,6 +1,6 @@
 {
  "enabled": true,
- "channel": "general",
+ "channel": "introductions",
  "every_hours": 24,
- "text": "**Welcome to Occupy SaaS.** We build open-source replacements for the SaaS tools everyone rents, and run them ourselves.\n\n**Start here**\n- Say hi in <#1561399235881205783>: what you build, or which SaaS you'd love to replace.\n- Pitch a target in <#1566513557535727627>.\n- Active projects: <#1566514416151961751> (open auth and identity) and <#1566514446967251034> (open CRM).\n- Writing code? <#1566513317474996344>.\n\n**Ask Aither** (mention it in any channel)\n- `@Aither what is zero-authy and how do I run it?`\n- `@Aither catch me up on #saas-replacement-suggestions`\n- `@Aither draft a spec for an open alternative to <tool>`\n\nWant the bot on your own model? Run `/selfhost`."
+ "text": "**Welcome to Occupy SaaS.** Basic software plumbing — login, CRM, e-sign — should be like water for starting a business: open, self-hostable, and free of per-seat rent.\n\n**3-step quickstart**\n1. **Say hello here** (<#1561399235881205783>): tell us what you build or which SaaS tool you want to replace (or build your Info Card with `/profile edit`).\n2. **How the commons works:** Occupy SaaS is an Apache-2.0 nonprofit commons (`zeroauthy` <#1566514416151961751>, `salescompel` <#1566514446967251034>, `signxline` <#1577913312421617754>). Commercial teams fund the mission via self-hosted retainers and support — never seat taxes.\n3. **Jump in:** check <#1577470632134709320> for daily digests & polls, pitch a target in <#1566513557535727627>, or claim an issue in <#1570087668727943207> (see `/bounties list`).\n\n*Need help? Mention `@Aither` in any project channel — `#general` stays human-first.*"
 }
